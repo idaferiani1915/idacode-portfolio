@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-mc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent-mc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <radialGradient id="glow-mc" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg-mc)"/>
+  <circle cx="400" cy="240" r="220" fill="url(#glow-mc)"/>
+  <g stroke="#334155" stroke-width="1" opacity="0.2">
+    <path d="M0 80 H800 M0 160 H800 M0 240 H800 M0 320 H800 M0 400 H800"/>
+    <path d="M160 0 V480 M320 0 V480 M480 0 V480 M640 0 V480"/>
+  </g>
+  <rect x="260" y="40" width="280" height="400" rx="28" fill="#030712" stroke="#1e293b" stroke-width="3"/>
+  <rect x="350" y="52" width="100" height="6" rx="3" fill="#334155"/>
+  <rect x="280" y="80" width="240" height="50" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="306" cy="105" r="14" fill="#06b6d4" fill-opacity="0.15"/>
+  <path d="M300 105 L306 99 L312 105 M306 99 V111" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="330" y="101" fill="#f8fafc" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="bold">MotoCare AI</text>
+  <text x="330" y="115" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="10">Vario 160 • Status: Optimal</text>
+  <rect x="280" y="145" width="240" height="120" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="400" cy="200" r="42" fill="none" stroke="#1e293b" stroke-width="8"/>
+  <circle cx="400" cy="200" r="42" fill="none" stroke="url(#accent-mc)" stroke-width="8" stroke-dasharray="264" stroke-dashoffset="66" stroke-linecap="round" transform="rotate(-90 400 200)"/>
+  <text x="400" y="202" text-anchor="middle" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="bold">88%</text>
+  <text x="400" y="218" text-anchor="middle" fill="#22d3ee" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600">Kondisi Oli</text>
+  <text x="400" y="250" text-anchor="middle" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="10">Ganti komponen dalam ~420 km</text>
+  <rect x="280" y="280" width="112" height="75" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="295" y="305" fill="#64748b" font-size="10" font-family="sans-serif">Prediksi V-Belt</text>
+  <text x="295" y="325" fill="#38bdf8" font-size="13" font-weight="bold" font-family="sans-serif">Aman</text>
+  <text x="295" y="342" fill="#94a3b8" font-size="9" font-family="sans-serif">Est. 3 Bulan</text>
+  <rect x="408" y="280" width="112" height="75" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="423" y="305" fill="#64748b" font-size="10" font-family="sans-serif">Total Jarak</text>
+  <text x="423" y="325" fill="#22d3ee" font-size="13" font-weight="bold" font-family="sans-serif">12.450 km</text>
+  <text x="423" y="342" fill="#94a3b8" font-size="9" font-family="sans-serif">Offline-First</text>
+  <rect x="280" y="370" width="240" height="44" rx="12" fill="url(#accent-mc)"/>
+  <text x="400" y="397" text-anchor="middle" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="bold">Diagnostik AI Pintar</text>
+</svg>
