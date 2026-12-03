@@ -217,9 +217,10 @@ function renderProjects(filter) {
       <div class="relative w-full aspect-[16/10] bg-slate-950 overflow-hidden border-b border-slate-800/80">
         <img 
           src="${project.image}" 
-          alt="Visualisasi Proyek ${project.title}" 
+          alt="Visualisasi Proyek ${project.title} — ${project.category}" 
           class="img-zoom w-full h-full object-cover"
           loading="lazy"
+          decoding="async"
           onerror="handleImageError(this, '${project.title}', '${project.category}')"
         />
         <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-60"></div>
@@ -345,7 +346,7 @@ function openProjectModal(projectId) {
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-900/90 text-cyan-300 border border-cyan-500/30 backdrop-blur-md mb-2">
           ${project.category}
         </span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">${project.title}</h2>
+        <h2 id="modal-title" class="text-2xl sm:text-3xl font-extrabold text-white">${project.title}</h2>
         <p class="text-sm text-slate-300 mt-1">${project.subtitle}</p>
       </div>
     </div>
@@ -377,12 +378,12 @@ function openProjectModal(projectId) {
 
       <!-- Fitur Utama -->
       <div>
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-cyan-400 mb-3 flex items-center gap-2">
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-cyan-400 mb-3 flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
           </svg>
           Fitur Utama &amp; Kapabilitas
-        </h4>
+        </h3>
         <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           ${featuresList}
         </ul>
@@ -390,7 +391,7 @@ function openProjectModal(projectId) {
 
       <!-- Tech Stack -->
       <div>
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Teknologi &amp; Tech Stack</h4>
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Teknologi &amp; Tech Stack</h3>
         <div class="flex flex-wrap gap-2">
           ${techStackBadges}
         </div>

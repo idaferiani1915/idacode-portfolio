@@ -1,0 +1,17 @@
+{
+  "name": "Ida Feriani Nurya — Software Developer & Intelligent Systems",
+  "short_name": "idacode.my.id",
+  "description": "Portofolio resmi Ida Feriani Nurya — Mahasiswa Informatika Sistem Cerdas Universitas Amikom Purwokerto.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060911",
+  "theme_color": "#060911",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "assets/fotoida.jpeg",
+      "sizes": "1361x1577",
+      "type": "image/jpeg"
+    }
+  ]
+}
